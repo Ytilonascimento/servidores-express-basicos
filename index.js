@@ -1,16 +1,16 @@
-// server.js - Projeto 1: Servidor de Usuários
+// index.js - Projeto 3: Servidor de Pedidos
 const express = require('express');
 const app = express();
-const PORT = 3001; // Porta 3001 para o Servidor de Usuários
+const PORT = 3003; // Porta 3003 para o Servidor de Pedidos
 
 // Rota de exemplo
 app.get('/', (req, res) => {
-  res.send('Servidor de Usuários rodando! Bem-vindo(a) Ytilonascimento.');
+  res.send('Servidor de Pedidos inicializado com sucesso! Ytilonascimento.');
 });
 
 // Iniciar o servidor
 app.listen(PORT, () => {
   console.log(`#######################################`);
-  console.log(`PROJETO 1: Servidor de Usuários rodando na porta ${PORT}`);
+  console.log(`PROJETO 3: Servidor de Pedidos rodando na porta ${PORT}`);
   console.log(`#######################################`);
 });
